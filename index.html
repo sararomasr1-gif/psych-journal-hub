@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Psych Journal Hub</title>
+  <style>
+    :root { --blue:#1f3a8a; --bg:#f6f7fb; --card:#fff; --muted:#666; }
+    body { font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif; margin:0; background:var(--bg); }
+    header { background:var(--blue); color:#fff; padding:24px 18px; }
+    header h1 { margin:0 0 6px; font-size:26px; }
+    header p { margin:0 0 12px; opacity:.95; }
+    nav a { color:#fff; text-decoration:none; font-weight:700; margin-right:12px; }
+    main { max-width: 980px; margin: 0 auto; padding: 18px; }
+    h2 { margin: 26px 0 10px; }
+    .card { background:var(--card); border-radius:14px; padding:16px; margin:12px 0; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+    .meta { margin:10px 0 12px; }
+    .tag { display:inline-block; font-size:12px; padding:5px 10px; border-radius:999px; background:#eef2ff; margin: 4px 6px 0 0; }
+    .btn { display:inline-block; background:var(--blue); color:#fff; text-decoration:none; padding:10px 14px; border-radius:12px; font-weight:700; }
+    .btn:hover { opacity:.9; }
+    footer { text-align:center; padding:20px; color:var(--muted); }
+    .note { color:var(--muted); margin-top:6px; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Psych Journal Hub</h1>
+    <p>Riviste scientifiche internazionali di psicologia + ricerca articoli</p>
+    <nav>
+      <a href="#riviste">Riviste</a>
+      <a href="#ricerca">Ricerca Articoli</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="riviste">
+      <h2>Riviste</h2>
+      <p class="note">Elenco con ambito, Impact Factor, tipo di accesso e link al sito ufficiale.</p>
+
+      <div id="lista-riviste">
+        <!-- INCOLLA QUI LE CARD generate da Gemini -->
+        <!-- Esempio (poi lo cancelli quando incolli le tue riviste): -->
+        <div class="card">
+          <h3>Nome Rivista</h3>
+          <div class="meta">
+            <span class="tag">Ambito: Psicologia clinica</span>
+            <span class="tag">IF: 0.0</span>
+            <span class="tag">Accesso: Hybrid</span>
+          </div>
+          <a class="btn" href="https://example.com" target="_blank" rel="noopener">Vai al sito</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="ricerca">
+      <h2>Ricerca Articoli</h2>
+      <p class="note">Motore di ricerca collegato ai siti delle riviste (Google Programmable Search Engine).</p>
+
+      <div class="card">
+        <!-- INCOLLA QUI IL CODICE DEL GOOGLE PROGRAMMABLE SEARCH ENGINE -->
+        <p><b>Incolla qui il codice del motore di ricerca</b> (script + box di ricerca) quando lo crei su programmablesearchengine.google.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>© Psych Journal Hub</small>
+  </footer>
+</body>
+</html>
